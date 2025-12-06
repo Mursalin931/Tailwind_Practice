@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="./output.css">
+    <title>portfolio_project</title>
+</head>
+
+<body class="bg-black bg-center bg-cover bg-fixed">
+    <!-- Hero section start -->
+    <!-- navbar start -->
+    <nav
+        class="navbar container mx-auto bg-secondery sticky top-0 z-50 w-full flex  flex-col md:flex-row p-2 gap-4 items-center border-b-2 border-b-bottom shadow-2xl rounded-b-md">
+        <div class="w-full md:w-auto flex justify-between ">
+            <img class="cursor-pointer w-[47px] h-[47px]  md:w-[50px] md:h-[47px] bg-white rounded-[100px] hover:animate-spin"
+                src="../img/bg-2.png" alt="logo">
+            <div class="show text-bottom block md:hidden cursor-pointer" href=""><i class="fa fa-bars pt-3 text-2xl"
+                    aria-hidden="true"></i></div>
+        </div>
+        <div class="hidden md:flex w-full flex-col md:flex-row gap-4 pl-5 justify-between items-center navshow">
+            <div class="flex flex-col md:flex-row gap-4 items-center cursor-pointer text-white">
+                <a>Home</a>
+                <a>About</a>
+                <a>Services</a>
+                <a>Contact us</a>
+            </div>
+            <div class="flex flex-col md:flex-row gap-4 items-center md:pr-4 pt-3 md:pt-0">
+                <div class="cursor-pointer text-bottom">
+                    <span>Login</span>
+                </div>
+                <button
+                    class="border border-bottom text-white py-2 px-4 rounded-sm cursor-pointer hover:bg-bottom transition duration-1000">
+                    Donate now
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- navbar END -->
+
+    <!-- hero start -->
+    <section class="container mx-auto flex flex-col md:flex-row items-center justify-between md:justify-evenly p-4">
+        <div class="p-20 mb-4">
+            <h1 class="text-2xl mb-4 text-bottom "><span class="text-primery font-playwrite font-bold">Tailwind
+                    CSS</span><br>
+                Course
+                Intructor
+            </h1>
+            <h2 class="text-4xl text-bottom mb-3 font-playwrite font-bold text-shadow-2xs">Mursalin Hasan</h2>
+            <p class="font-thin text-md text-bottom mb-10">Founder Mr. Lasy Coder..</p>
+            <div class="flex justify-start gap-4 items-center ">
+                <button
+                    class="border  px-4 py-1 border-bottom text-white cursor-pointer rounded-md bg-bottom hover:bg-transparent hover:text-bottom transition duration-75">Get
+                    Token</button>
+                <button
+                    class="border px-4 py-1  text-bottom rounded-md  hover:bg-bottom cursor-pointer hover:text-white transition duration-75">Enroll</button>
+            </div>
+        </div>
+        <div class="pt-4">
+            <img class="w-[300px] h-[400px] " src="../img/bg-1.png" alt="hero">
+        </div>
+
+    </section>
+
+    <!-- hero END -->
+    <!-- about section start -->
+
+
+    <!-- about section END -->
+
+    <section class="container bg-black mx-auto">
+        <div class="w-full h-auto flex flex-col md:flex-row justify-between gap-4 items-center p-10">
+            <div
+                class="relative w-full md:w-1/2 h-screen bg-black rounded-md inset-shadow-purple-950 overflow-hidden border-2 border-r-10  border-bottom">
+                <div class="absolute top-0 left-0 h-full w-1/2 bg-bottom -skew-x-12 origin-top-left ">
+                </div>
+                <div class="relative flex z-20 items-center justify-center pt-13">
+                    <img class="w-[400px] h-[500px] bg-cyan-200 rounded-2xl shadow-black-2xl border-10 border-bottom"
+                        src="../img/man.png" alt="">
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/2">
+                <div class="w-full flex flex-col justify-center items-center">
+                    <h1 class="font-poppins text-[51px] font-bold leading-[62px] text-bottom">I'm steve milner.</h1>
+                    <h1 class="font-poppins text-[51px] font-bold leading-[62px] text-white">Web develpoer...
+                    </h1>
+                    <p class="w-full text-bottom text-justify p-4 ">A motivated and detail-oriented Web Developer
+                        seeking an
+                        entry-level position to apply my skills in HTML, CSS, Tailwind, JavaScript, and responsive
+                        design. Eager to contribute to real-world projects, learn modern frameworks, and grow as a
+                        professional developer while delivering clean, efficient, and user-focused web solutions.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!--Service Section start  -->
+    <section class="w-container p-4 mx-auto ">
+        <div class="w-full mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 px-2 md:px-25 ">
+            <div class="w-full h-[300px] card shadow-lg bg-offwhite mx-auto ">
+                <div class="card-body ">
+                    <h1 class="card-title text-bottom border-b">Web Design</h1>
+                    <p class="text-shadow-2xs text-bottom">Modern and clean UI/UX design with a mobile-friendly layout.
+                    </p>
+                    <div class="pl-4">
+                        <li class=" text-bottom">Modern UI Design</li>
+                        <li class=" text-bottom">Landing Page Design</li>
+                        <li class=" text-bottom">Responsive Layout Design</li>
+                    </div>
+                    <div class="text-bottom flex justify-between items-center p-4 border-b">
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75 bi bi-folder-fill"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75  bi bi-discord"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-1000  bi bi-github"></i>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="w-full h-[300px] card shadow-lg bg-offwhite mx-auto ">
+                <div class="card-body ">
+                    <h1 class="card-title text-bottom border-b">Front-end Development</h1>
+                    <p class="text-shadow-2xs text-bottom">Modern and clean UI/UX design with a mobile-friendly layout.
+                    </p>
+                    <div class="pl-4">
+                        <li class=" text-bottom">HTML, CSS, Tailwind</li>
+                        <li class=" text-bottom">JavaScript / React</li>
+                        <li class=" text-bottom">Pixel-perfect UI build</li>
+                    </div>
+                    <div class="text-bottom flex justify-between items-center p-4 border-b">
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75 bi bi-folder-fill"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75  bi bi-discord"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-1000  bi bi-github"></i>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="w-full h-[300px] card shadow-lg bg-offwhite mx-auto ">
+                <div class="card-body ">
+                    <h1 class="card-title text-bottom border-b">Responsive Web Development</h1>
+                    <p class="text-shadow-2xs text-bottom">Modern and clean UI/UX design with a mobile-friendly layout.
+                    </p>
+                    <div class="pl-4">
+                        <li class=" text-bottom">Mobile-first</li>
+                        <li class=" text-bottom">Tablet, Desktop optimized</li>
+                        <li class=" text-bottom">Pixel-perfect UI build</li>
+                    </div>
+                    <div class="text-bottom flex justify-between items-center p-4 border-b">
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75 bi bi-folder-fill"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75  bi bi-discord"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-1000  bi bi-github"></i>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="w-full h-[300px] card shadow-lg bg-offwhite mx-auto ">
+                <div class="card-body ">
+                    <h1 class="card-title text-bottom border-b">Bug Fixing</h1>
+                    <p class="text-shadow-2xs text-bottom">Modern and clean UI/UX design with a mobile-friendly layout.
+                    </p>
+                    <div class="pl-4">
+                        <li class=" text-bottom">Layout issue fixing</li>
+                        <li class=" text-bottom">Tailwind/CSS bug fix</li>
+                        <li class=" text-bottom">JavaScript error fix</li>
+                    </div>
+                    <div class="text-bottom flex justify-between items-center p-4 border-b">
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75 bi bi-folder-fill"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75  bi bi-discord"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-1000  bi bi-github"></i>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="w-full h-[300px] card shadow-lg bg-offwhite mx-auto ">
+                <div class="card-body ">
+                    <h1 class="card-title text-bottom border-b">Website Speed Optimization</h1>
+                    <p class="text-shadow-2xs text-bottom">Modern and clean UI/UX design with a mobile-friendly layout.
+                    </p>
+                    <div class="pl-4">
+                        <li class=" text-bottom">Image optimization</li>
+                        <li class=" text-bottom">JS/CSS minify</li>
+                        <li class=" text-bottom">Faster loading setup</li>
+                    </div>
+                    <div class="text-bottom flex justify-between items-center p-4 border-b">
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75 bi bi-folder-fill"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75  bi bi-discord"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-1000  bi bi-github"></i>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="w-full h-[300px] card shadow-lg bg-offwhite mx-auto ">
+                <div class="card-body ">
+                    <h1 class="card-title text-bottom border-b ">API Integration</h1>
+                    <p class="text-shadow-2xs text-bottom">Modern and clean UI/UX design with a mobile-friendly layout.
+                    </p>
+                    <div class="pl-4">
+                        <li class=" text-bottom">Fetch API</li>
+                        <li class=" text-bottom">REST API</li>
+                        <li class=" text-bottom">Third-party API connect</li>
+                    </div>
+                    <div class="text-bottom flex justify-between items-center p-4 border-b">
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75 bi bi-folder-fill"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-75  bi bi-discord"></i>
+                        <i
+                            class="text-2xl shadow-2xl cursor-pointer hover:text-secondary  transition duration-1000  bi bi-github"></i>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="w-full grid grid-cols-2 md:grid-cols-4 gap-2 mx-auto p-5 md:p-25">
+            <div class="w-full card h-[100px] bg-bottom flex justify-center items-center">
+                <div class="card-title">250+</div>
+                <div class="card-title">Work Completed</div>
+            </div>
+
+            <div class="w-full card h-[100px] bg-bottom flex justify-center items-center">
+                <div class="card-title">25+</div>
+                <div class="card-title">New Projects</div>
+            </div>
+
+            <div class="w-full card h-[100px] bg-bottom flex justify-center items-center">
+                <div class="card-title">30+</div>
+                <div class="card-title">Happy Clients</div>
+            </div>
+
+            <div class="w-full card h-[100px] bg-bottom flex justify-center items-center">
+                <div class="card-title">20+</div>
+                <div class="card-title">Total Awards</div>
+            </div>
+        </div>
+    </section>
+    <!-- Service section END -->
+
+    <!-- contact section start -->
+
+    <section class="w-container p-2">
+        <div class="w-full  flex justify-between items-center gap-2 mx-auto p-2 md:px-25 flex-col md:flex-row ">
+            <!-- left side start -->
+            <div class="w-full  p-4">
+                <img class="w-[300px] mx-auto h-auto" src="../img/left.png" alt="">
+            </div>
+
+            <!--Right side start  -->
+            <div class="w-full p-4 ">
+                <div class="w-full p-4 ">
+                    <form class="w-full flex flex-col gap-4" action="">
+                        <div class="w-full flex  flex-col gap-2">
+                            <label class="label" for="Name">Name</label>
+                            <input class="p-4 input outline-none" type="text" placeholder="Name">
+                        </div>
+                        <div class="w-full flex  flex-col gap-2">
+                            <label class="label" for="Email">Enter your Email</label>
+                            <input class="p-4 input outline-none" type="email" placeholder="Enter your Email">
+                        </div>
+                        <div class="w-full flex  flex-col gap-2">
+                            <label class="label" for="Name">Massage</label>
+                            <textarea class="p-4 textarea outline-none" name="massage" id=""
+                                placeholder="type Massage"></textarea>
+                        </div>
+                        <div>
+                            <button class="btn btn-outline">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- contact section  END -->
+
+    <!-- footer section start -->
+    <footer class="footer sm:footer-horizontal bg-base-300 text-base-content p-10 ">
+        <nav>
+            <h6 class="footer-title">Services</h6>
+            <a class="link link-hover">Branding</a>
+            <a class="link link-hover">Design</a>
+            <a class="link link-hover">Marketing</a>
+            <a class="link link-hover">Advertisement</a>
+        </nav>
+        <nav>
+            <h6 class="footer-title">Company</h6>
+            <a class="link link-hover">About us</a>
+            <a class="link link-hover">Contact</a>
+            <a class="link link-hover">Jobs</a>
+            <a class="link link-hover">Press kit</a>
+        </nav>
+        <nav>
+            <h6 class="footer-title">Social</h6>
+            <div class="grid grid-flow-col gap-4">
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        class="fill-current">
+                        <path
+                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z">
+                        </path>
+                    </svg>
+                </a>
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        class="fill-current">
+                        <path
+                            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z">
+                        </path>
+                    </svg>
+                </a>
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        class="fill-current">
+                        <path
+                            d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+        </nav>
+    </footer>
+
+    <!-- Footer section END -->
+    <script src="./app.js"></script>
+</body>
+
+</html>
